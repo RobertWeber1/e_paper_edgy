@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "e_paper")(type "KiCad")(uri "${KIPRJMOD}/e_paper.pretty")(options "")(descr ""))
+  (lib (name "put_on_edge")(type "KiCad")(uri "/home/robert/workspace/pcb/isolated_inputs/libs/put_on_edge/put_on_edge.pretty")(options "")(descr ""))
+)
